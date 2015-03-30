@@ -1,7 +1,10 @@
-# 注册
+### 注册
 > /student/register 
+
 > POST
+
 > 学生注册,手机号需加密后传输
+
 <table>
     <tr>
         <th>名称</th>
