@@ -32,6 +32,8 @@
     </tr>    
 </table>
 
+***
+
 ###### 更新资料
 
 > `/student/updateProfile`
@@ -66,3 +68,5 @@
         <td>多个以逗号分隔</td>
     </tr>    
 </table>
+
+***
