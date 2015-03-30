@@ -147,6 +147,6 @@
 
 > `GET`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,code:XS,name:销售,order:1},{xxx},{xxx}]}`
 
 ***

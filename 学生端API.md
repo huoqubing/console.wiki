@@ -109,7 +109,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -134,7 +134,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -183,7 +183,7 @@
 
 > `POST`
 
-> `{status:0,data:{}}`
+> `{status:0,data:{id:1,title:'照片英才',regionId:5,readCount:20,fieldId:3,needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
 
 <table>
     <tr>
@@ -245,7 +245,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',status:'end'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -282,7 +282,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,msg:成功}`
 
 <table>
     <tr>
@@ -436,7 +436,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',dateTime:'2015-04-01',type:'-1'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -473,7 +473,7 @@
 
 > `POST`
 
-> `{status:0,data:{}}`
+> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',longitude:20.232,latitude:130.003,dateTime:'2015-04-01',detail:'愚人节，找个人一块吃饭，看定影',type:'-1',comments:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',content:'这个活动不错',createTime:'2015-04-01 20:20:22'},{xxx},{xxx}]members:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -504,7 +504,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -554,7 +554,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',title:'蛋黄派标题'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -592,7 +592,7 @@
 
 > `POST`
 
-> `{status:0,data:{}}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',title:'蛋黄派标题',content:'蛋黄派内容'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -624,7 +624,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',distance:'200m'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -668,13 +668,66 @@
 
 ***
 
+
+###### 获取学生简要信息
+> 用于查看好友信息，达人信息，附近的人信息等，可扩充字段
+
+> `/student/getStudentInfo`
+
+> `POST`
+
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>longitude</td>
+        <td>经度</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>latitude</td>
+        <td>纬度</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>pagesize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td></td>
+    </tr>                
+    
+</table>
+
+***
+
+
 ###### 好友列表
 
 > `/student/friendList`
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -781,7 +834,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -806,6 +859,37 @@
         <td>page</td>
         <td>分页</td>
         <td>否</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+
+###### 简历详情
+
+> `/student/cvDetail`
+
+> `POST`
+
+> `{status:0,data:{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvid</td>
+        <td>简历id</td>
+        <td>是</td>
         <td></td>
     </tr>
 </table>
@@ -919,7 +1003,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-04-07 20:00:00',status:'done',merchantId:2,merchantName:'苏大兼职'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -956,7 +1040,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'蛋黄派标题',createTime:'2015-03-30 10:20:32'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -986,6 +1070,90 @@
 </table>
 
 ***
+
+
+###### 发布蛋黄派
+
+> `/student/saveArticle`
+
+> `POST`
+
+> `{status:0,msg:成功}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>title</td>
+        <td>蛋黄派标题</td>
+        <td>是</td>
+        <td></td>
+    </tr> 
+    <tr>
+        <td>content</td>
+        <td>蛋黄派内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>  
+           
+</table>
+
+***
+
+
+###### 修改蛋黄派
+
+> `/student/updateArticle`
+
+> `POST`
+
+> `{status:0,msg:成功}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>articleId</td>
+        <td>蛋黄派id</td>
+        <td>是</td>
+        <td></td>
+    </tr>  
+    <tr>
+      <td>title</td>
+      <td>蛋黄派标题</td>
+      <td>是</td>
+      <td></td>
+    </tr> 
+    <tr>
+      <td>content</td>
+      <td>蛋黄派内容</td>
+      <td>是</td>
+      <td></td>
+    </tr>       
+</table>
+
+***
+
 
 ###### 删除我的蛋黄派
 
@@ -1025,7 +1193,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,merchantId:2,merchantName:'苏大兼职顾问',jobId:3,jobTitle:'照片派单',addCount:5,createTime:'2015-04-01 10:02:22'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1063,7 +1231,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,type:'activity',createTime:'2015-04-01 10:00:00',content:'这个活动好，很多美女'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1101,7 +1269,7 @@
 
 > `POST`
 
-> `{status:0,data:{}}`
+> `{status:0,data:{isNeed:'Y',type:'android',type:'url',file:'xxxxx',url:'xxxx.apk'}}`
 
 <table>
     <tr>
@@ -1169,7 +1337,7 @@
 
 > `POST`
 
-> `{status:0,data:{}}`
+> `{status:0,data:{title:'关于3.1版本',content:'新版本优点'}}`
 
 <table>
     <tr>
@@ -1200,7 +1368,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
 
 <table>
     <tr>

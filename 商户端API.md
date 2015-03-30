@@ -133,7 +133,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,title:'招聘促销英才',readCount:20,status:'招聘中',createTime:'2015-03-30 10:20:22',tag:''}]}`
 
 <table>
     <tr>
@@ -161,6 +161,37 @@
         <td></td>
     </tr>    
     
+</table>
+
+***
+
+###### 兼职详情
+
+> `/merchant/jobDetail`
+
+> `POST`
+
+> `{status:0,data:{id:1,title:'照片英才',regionId:5,readCount:20,fieldId:3,needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>jobid</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
@@ -440,7 +471,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',price:233.0,detail:'价格还可以商量'}]}`
 
 <table>
     <tr>
@@ -520,7 +551,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -553,6 +584,37 @@
         <td>否</td>
         <td></td>
     </tr>    
+</table>
+
+***
+
+###### 简历详情
+
+> `/merchant/cvDetail`
+
+> `POST`
+
+> `{status:0,data:{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvid</td>
+        <td>简历id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
@@ -600,7 +662,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -637,7 +699,7 @@
 
 > `POST`
 
-> `{status:0,data:[]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
 
 <table>
     <tr>
