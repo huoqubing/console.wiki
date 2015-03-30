@@ -150,3 +150,28 @@
 > `{status:0,data:[{id:1,code:XS,name:销售,order:1},{xxx},{xxx}]}`
 
 ***
+
+###### 获取区域列表
+
+> `/common/getRegionList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,name:'江苏',parentId:-1},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>parentId</td>
+        <td>父级id<td>
+        <td>是</td>
+        <td>省级可传-1</td>
+    </tr>
+</table>
+
+***

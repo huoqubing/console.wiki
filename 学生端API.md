@@ -109,7 +109,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -134,7 +134,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -183,7 +183,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',regionId:5,readCount:20,fieldId:3,needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
+> `{status:0,data:{id:1,title:'照片英才',regionName:'苏州',readCount:20,fieldName:'促销',needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
 
 <table>
     <tr>
@@ -245,7 +245,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',status:'end'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',status:'end'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1003,7 +1003,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-04-07 20:00:00',status:'done',merchantId:2,merchantName:'苏大兼职'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-04-07 20:00:00',status:'done',merchantId:2,merchantName:'苏大兼职'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1368,7 +1368,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionId:2,fieldId:5,salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
 
 <table>
     <tr>

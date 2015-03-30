@@ -171,7 +171,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',regionId:5,readCount:20,fieldId:3,needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
+> `{status:0,data:{id:1,title:'照片英才',regionName:'苏州',readCount:20,fieldName:'促销',needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
 
 <table>
     <tr>
