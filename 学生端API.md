@@ -187,7 +187,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -212,7 +212,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -261,7 +261,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:{}}`
 
 <table>
     <tr>
@@ -514,7 +514,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -551,7 +551,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:{}}`
 
 <table>
     <tr>
@@ -582,7 +582,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -632,7 +632,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -670,7 +670,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:{}}`
 
 <table>
     <tr>
@@ -702,7 +702,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -752,7 +752,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -859,7 +859,7 @@
 
 > `POST`
 
-> `{status:0,data{}}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -997,7 +997,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -1034,7 +1034,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -1071,7 +1071,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,msg:成功}`
 
 <table>
     <tr>
@@ -1103,7 +1103,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -1141,7 +1141,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
@@ -1179,7 +1179,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:{}}`
 
 <table>
     <tr>
@@ -1247,7 +1247,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:{}}`
 
 <table>
     <tr>
@@ -1278,7 +1278,7 @@
 
 > `POST`
 
-> `{status:0,data[]}`
+> `{status:0,data:[]}`
 
 <table>
     <tr>
