@@ -1,7 +1,7 @@
-#### 注册
-> /student/register 
+###### 注册
+> `/student/register`
 
-> POST
+> `POST`
 
 > `{status:0,msg:注册成功}`
 
@@ -32,11 +32,11 @@
     </tr>    
 </table>
 
-##### 更新资料
+###### 更新资料
 
-> /student/updateProfile
+> `/student/updateProfile`
 
-> POST
+> `POST`
 
 > `{status:0,msg:更新成功}`
 
