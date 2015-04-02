@@ -3,7 +3,7 @@
 
 > `POST`
 
-> `{status:0,msg:成功}`
+> `{status:0,msg:'成功'}`
 
 <table>
     <tr>
@@ -16,13 +16,13 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>password</td>
         <td>密码</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>smsCode</td>
@@ -64,19 +64,19 @@
     <tr>
         <td>description</td>
         <td>描述</td>
-        <td>是</td>
+        <td>否</td>
         <td></td>
     </tr>
     <tr>
         <td>contacts</td>
-        <td>联系人</td>
-        <td>是</td>
+        <td>负责人</td>
+        <td>否</td>
         <td></td>
     </tr>        
     <tr>
         <td>contactInfo</td>
-        <td>联系信息</td>
-        <td>是</td>
+        <td>联系方式</td>
+        <td>否</td>
         <td></td>
     </tr>
     <tr>
@@ -86,11 +86,23 @@
         <td></td>
     </tr>           
     <tr>
-        <td>field</td>
+        <td>fieldId</td>
         <td>求职意向id</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
-    </tr>    
+    </tr>  
+    <tr>
+        <td>businessLicencePic</td>
+        <td>营业执照</td>
+        <td>否</td>
+        <td></td>
+    </tr>  
+    <tr>
+        <td>avatar</td>
+        <td>头像</td>
+        <td>否</td>
+        <td></td>
+    </tr>        
 </table>
 
 ***
@@ -115,13 +127,13 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>password</td>
         <td>密码</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
 </table>
 
@@ -133,7 +145,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销英才',readCount:20,status:'招聘中',createTime:'2015-03-30 10:20:22',tag:''}]}`
+> `{status:0,data:[{id:1,title:'招聘促销英才',regionName:'南京',description:'负责向南京市沿街门面免费投放刊物',readCount:20,favoriteCount:3,appreciateCount:3,status:'招聘中',createTime:'2015-03-30 10:20:22',tag:'',beginTime:'2015-04-01',endTime:'2015-05-01'}]}`
 
 <table>
     <tr>
@@ -149,7 +161,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -171,7 +183,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',regionName:'苏州',readCount:20,fieldName:'促销',needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
+> `{status:0,data:{id:1,title:'照片英才',regionName:'南京',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元/天',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'week',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'2015-04-01',endTime:'2015-05-01',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康'}}`
 
 <table>
     <tr>
@@ -187,7 +199,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -196,125 +208,11 @@
 
 ***
 
-###### 发布招聘
+###### 发布或更新招聘
 
-> `/merchant/saveJob`
+> `传入正确的jobid参数，则更新对于的招聘。否则发布新的招聘`
 
-> `POST`
-
-> `{status:0,msg:成功}`
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>title</td>
-        <td>标题</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>region</td>
-        <td>区域</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>field</td>
-        <td>种类</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>needCount</td>
-        <td>所需人数</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>salary</td>
-        <td>薪水</td>
-        <td>是</td>
-        <td></td>
-    </tr>  
-    <tr>
-        <td>salaryUnit</td>
-        <td>薪水单位</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>address</td>
-        <td>地址</td>
-        <td>否</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>contacts</td>
-        <td>联系人</td>
-        <td>否</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>contactInfo</td>
-        <td>联系方式</td>
-        <td>否</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>longitude</td>
-        <td>经度</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>latitude</td>
-        <td>纬度</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>isAuction</td>
-        <td>是否竞价</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>referPrice</td>
-        <td>参考价格</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>chargeType</td>
-        <td>结算类型</td>
-        <td>否</td>
-        <td></td>
-    </tr> 
-    <tr>
-        <td>endTime</td>
-        <td>截止日期</td>
-        <td>否</td>
-        <td></td>
-    </tr>     
-                            
-</table>
-
-***
-
-###### 修改招聘
-
-> `/merchant/updateJob`
+> `/merchant/saveOrUpdateJob`
 
 > `POST`
 
@@ -334,9 +232,9 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
-        <td>职位id</td>
-        <td>是</td>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>否</td>
         <td></td>
     </tr>    
     <tr>
@@ -358,6 +256,12 @@
         <td></td>
     </tr>
     <tr>
+        <td>jobType</td>
+        <td>类型</td>
+        <td>是</td>
+        <td>暑假工，实习，兼职</td>
+    </tr>
+    <tr>
         <td>needCount</td>
         <td>所需人数</td>
         <td>是</td>
@@ -424,12 +328,35 @@
         <td></td>
     </tr> 
     <tr>
+        <td>beginTime</td>
+        <td>开始日期</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>endTime</td>
         <td>截止日期</td>
         <td>否</td>
         <td></td>
     </tr>     
-                            
+    <tr>
+        <td>workTime</td>
+        <td>兼职时间</td>
+        <td>否</td>
+        <td></td>
+    </tr> 
+    <tr>
+        <td>description</td>
+        <td>兼职描述</td>
+        <td>否</td>
+        <td></td>
+    </tr>     
+    <tr>
+        <td>require</td>
+        <td>兼职要求</td>
+        <td>否</td>
+        <td></td>
+    </tr>                                
 </table>
 
 ***
@@ -440,7 +367,7 @@
 
 > `POST`
 
-> `{status:0,msg:成功}`
+> `{status:0,msg:'成功'}`
 
 <table>
     <tr>
@@ -456,7 +383,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
@@ -487,13 +414,13 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -530,13 +457,13 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
-        <td>auctionid</td>
+        <td>auctionId</td>
         <td>竞价id</td>
         <td>是</td>
         <td></td>
@@ -551,7 +478,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'adbXdkjf.png',score:200,workCount:10,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -567,13 +494,19 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>type</td>
+        <td>类型</td>
+        <td>是</td>
+        <td>apply 申请状态,approve 已通过</td>
+    </tr>    
+    <tr>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -594,7 +527,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
+> `{status:0,data:{id:1,phone:'13711111111',nickname:'大将军',realName:'方乐乐',gender:'女',regionId:1,avatar:'adbXdkjf.png',field:'1,3,4'score:200,slogan:'我的时间，我做主',school:'苏州大学',introduce:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
 
 <table>
     <tr>
@@ -610,7 +543,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id</td>
         <td>是</td>
         <td></td>
@@ -641,13 +574,13 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id</td>
         <td>是</td>
         <td></td>
@@ -662,7 +595,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'adbXdkjf.png',score:200,workCount:10,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -678,7 +611,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -699,7 +632,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'adbXdkjf.png',score:200,workCount:10,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -715,7 +648,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -729,6 +662,57 @@
 </table>
 
 ***
+
+
+###### 找人列表
+
+> `/merchant/searchList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'adbXdkjf.png',score:200,workCount:10,slogan:'我的时间，我做主',school:'苏州大学',profile:'我是一个好学生，希望雇用我'},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域id</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>fieldId</td>
+        <td>类型</td>
+        <td>否</td>
+        <td></td>
+    </tr>         
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td></td>
+    </tr>    
+</table>
+
+***
+
 
 ###### 给学生评价
 
@@ -752,13 +736,13 @@
         <td></td>
     </tr>
     <tr>
-        <td>studentid</td>
+        <td>studentId</td>
         <td>学生id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>职位id</td>
         <td>是</td>
         <td></td>
@@ -803,6 +787,31 @@
     <tr>
         <td>content</td>
         <td>设置详情</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+
+###### 退出
+
+> `/student/loginOut`
+
+> `POST`
+
+> `{status:0,msg:成功}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
         <td>是</td>
         <td></td>
     </tr>

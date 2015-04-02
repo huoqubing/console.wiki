@@ -3,7 +3,7 @@
 
 > `POST`
 
-> `{status:0,msg:成功}`
+> `{status:0,msg:'成功'}`
 
 <table>
     <tr>
@@ -16,13 +16,13 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>password</td>
         <td>密码</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>smsCode</td>
@@ -40,7 +40,7 @@
 
 > `POST`
 
-> `{status:0,msg:成功}`
+> `{status:0,msg:'成功'}`
 
 <table>
     <tr>
@@ -62,7 +62,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>field</td>
+        <td>fieldId</td>
         <td>求职意向id</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
@@ -72,13 +72,13 @@
 ***
 
 ###### 登录
-> 登录成功后，会生成唯一token，写入response。客户端随后操作，request均会传递该token，服务端均会验证该token
+> 登录成功后，会生成唯一token，写入response。客户端随后操作，request均需传递该token，服务端均会验证该token
 
 > `/student/login`
 
 > `POST`
 
-> `{status:0,msg:成功}`
+> `{status:0,msg:'成功'}`
 
 <table>
     <tr>
@@ -91,13 +91,13 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>password</td>
         <td>密码</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
 </table>
 
@@ -109,7 +109,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,merchantId:2,merchantName:'硕硕的糖果睡衣店',isCertify:'Y',readCount:80,distance:'1.3km',title:'招聘促销',fieldName:'促销',salary:20,salaryUnit:'元/天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-05-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -122,7 +122,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
 </table>
 
@@ -134,7 +134,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,merchantId:2,merchantName:'硕硕的糖果睡衣店',isCertify:'Y',readCount:80,distance:'1.3km',title:'招聘促销',fieldName:'促销',salary:20,salaryUnit:'元/天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-05-01 08:00:00'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -162,7 +162,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -199,7 +199,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -230,7 +230,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -261,7 +261,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -298,7 +298,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>favoriteid</td>
+        <td>favoriteId</td>
         <td>收藏id</td>
         <td>是</td>
         <td></td>
@@ -329,7 +329,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -366,7 +366,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -378,7 +378,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id</td>
         <td>否</td>
         <td></td>
@@ -409,7 +409,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobid</td>
+        <td>jobId</td>
         <td>兼职id</td>
         <td>是</td>
         <td></td>
@@ -452,7 +452,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -489,7 +489,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>activityid</td>
+        <td>activityId</td>
         <td>活动id</td>
         <td>是</td>
         <td></td>
@@ -526,13 +526,13 @@
         <td>全服务器/区域</td>
     </tr>
     <tr>
-        <td>regionid</td>
+        <td>regionId</td>
         <td>区域id</td>
         <td>否</td>
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -570,7 +570,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -608,7 +608,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>articleid</td>
+        <td>articleId</td>
         <td>蛋黄派id</td>
         <td>是</td>
         <td></td>
@@ -652,7 +652,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -704,7 +704,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -743,7 +743,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -781,7 +781,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>friendid</td>
+        <td>friendId</td>
         <td>被添加者id</td>
         <td>是</td>
         <td></td>
@@ -819,7 +819,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>friendid</td>
+        <td>friendId</td>
         <td>好友id</td>
         <td>是</td>
         <td></td>
@@ -850,7 +850,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -887,7 +887,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id</td>
         <td>是</td>
         <td></td>
@@ -950,7 +950,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id
         <td>是</td>
         <td></td>
@@ -988,7 +988,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>cvid</td>
+        <td>cvId</td>
         <td>简历id
         <td>是</td>
         <td></td>
@@ -1019,7 +1019,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -1056,7 +1056,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -1209,7 +1209,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -1247,7 +1247,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -1293,70 +1293,8 @@
     <tr>
         <td>version</td>
         <td>当前版本</td>
-        <td>否</td>
-        <td></td>
-    </tr>       
-</table>
-
-***
-
-###### 用户反馈
-
-> `/student/saveFeedback`
-
-> `POST`
-
-> `{status:0,msg:成功}`
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
         <td>是</td>
         <td></td>
-    </tr>
-    <tr>
-        <td>content</td>
-        <td>反馈信息</td>
-        <td>是</td>
-        <td></td>
-    </tr>       
-</table>
-
-***
-
-###### 关于
-
-> `/student/about`
-
-> `POST`
-
-> `{status:0,data:{title:'关于3.1版本',content:'新版本优点'}}`
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>type</td>
-        <td>客户端类型</td>
-        <td>是</td>
-        <td>ios6/ios7/android</td>
     </tr>       
 </table>
 
@@ -1384,7 +1322,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>pagesize</td>
+        <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
         <td></td>
@@ -1432,7 +1370,7 @@
 
 ###### 退出
 
-> `/student/loginout`
+> `/student/loginOut`
 
 > `POST`
 
