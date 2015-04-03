@@ -818,3 +818,34 @@
 </table>
 
 ***
+
+###### 更新营业执照/个人身份证
+
+> `/merchant/updateBusinessLicence`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>   
+    <tr>
+        <td>businessLicence</td>
+        <td>营业执照/个人身份证key</td>
+        <td>是</td>
+        <td></td>
+    </tr>       
+</table>
+
+***
