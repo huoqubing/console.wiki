@@ -129,7 +129,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -197,7 +197,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td></td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>type</td>
