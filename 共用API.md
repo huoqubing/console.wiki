@@ -405,3 +405,40 @@
 </table>
 
 ***
+
+###### 更新头像
+
+> `/common/updateAvatar`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/student(学生)</td>
+    </tr>    
+    <tr>
+        <td>avatar</td>
+        <td>头像图片key</td>
+        <td>是</td>
+        <td></td>
+    </tr>       
+</table>
+
+***
