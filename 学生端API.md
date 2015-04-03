@@ -16,7 +16,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>password</td>
@@ -91,7 +91,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>password</td>
@@ -122,7 +122,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>加密</td>
+        <td></td>
     </tr>
 </table>
 
@@ -523,7 +523,7 @@
         <td>type</td>
         <td>类型</td>
         <td>是</td>
-        <td>全服务器/区域</td>
+        <td>all(全服务器)/ region(区域)</td>
     </tr>
     <tr>
         <td>regionId</td>
