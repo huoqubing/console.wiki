@@ -250,7 +250,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>field</td>
+        <td>fieldId</td>
         <td>种类</td>
         <td>是</td>
         <td></td>
@@ -527,7 +527,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,phone:'13711111111',nickname:'大将军',realName:'方乐乐',gender:'女',regionId:1,avatar:'adbXdkjf.png',field:'1,3,4'score:200,slogan:'我的时间，我做主',school:'苏州大学',introduce:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
+> `{status:0,data:{id:1,phone:'13711111111',nickname:'大将军',realName:'方乐乐',gender:'女',regionId:1,avatar:'adbXdkjf.png',fieldId:'1,3,4'score:200,slogan:'我的时间，我做主',school:'苏州大学',introduce:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178}}`
 
 <table>
     <tr>
