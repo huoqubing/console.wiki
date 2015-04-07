@@ -34,6 +34,32 @@
 
 ***
 
+
+###### 获取资料
+
+> `/student/getProfile`
+
+> `POST`
+
+> `{status:0,data:{id:1,realName:'小周',fieldId:'1'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+
 ###### 更新资料
 
 > `/student/updateProfile`
