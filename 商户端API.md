@@ -36,6 +36,31 @@
 
 ###### 更新资料
 
+> `/merchant/getProfile`
+
+> `POST`
+
+> `{status:0,data:{id:1,name:'商户',description:'一家好公司',contacts:'周先生',contactInfo:'南京市',businessLicencePic:'aaa.png',avatar:'bbb.png',fieldId:'1,3,4'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>      
+</table>
+
+***
+
+###### 更新资料
+
 > `/merchant/updateProfile`
 
 > `POST`
