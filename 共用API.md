@@ -357,6 +357,18 @@
         <td>客户类型</td>
         <td>是</td>
         <td>merchant(企业)/student(学生)</td>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型</td>
+        <td>是</td>
+        <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>当前版本</td>
+        <td>是</td>
+        <td></td>
     </tr>    
     <tr>
         <td>content</td>
