@@ -412,6 +412,12 @@
         <td>客户端类型</td>
         <td>是</td>
         <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>客户端版本</td>
+        <td>是</td>
+        <td>1.0</td>
     </tr>       
 </table>
 
