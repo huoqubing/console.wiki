@@ -408,7 +408,7 @@
         <td>merchant(企业)/student(学生)</td>
     </tr>      
     <tr>
-        <td>type</td>
+        <td>clientType</td>
         <td>客户端类型</td>
         <td>是</td>
         <td>ios6/ios7/android</td>
