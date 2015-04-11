@@ -66,50 +66,6 @@
 
 ***
 
-
-###### 设置密码
-
-> `/common/setPassword`
-
-> `POST`
-
-> `{status:0,msg:'成功'}`
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>type</td>
-        <td>注册类型</td>
-        <td>是</td>
-        <td>student(学生)/merchant(商家)</td>
-    </tr>
-    <tr>
-        <td>smsCode</td>
-        <td>验证码</td>
-        <td>是</td>
-        <td></td>
-    </tr>  
-    <tr>
-        <td>password</td>
-        <td>密码</td>
-        <td>是</td>
-        <td>对称加密</td>
-    </tr>    
-</table>
-
-***
-
 ###### 重设密码
 
 > `/common/resetPassword`
