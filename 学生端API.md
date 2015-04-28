@@ -718,29 +718,12 @@
         <td></td>
     </tr>
     <tr>
-        <td>longitude</td>
-        <td>经度</td>
+        <td>studentId</td>
+        <td>学生ID</td>
         <td>是</td>
         <td></td>
     </tr>
-    <tr>
-        <td>latitude</td>
-        <td>纬度</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>pageSize</td>
-        <td>分页</td>
-        <td>否</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>page</td>
-        <td>分页</td>
-        <td>否</td>
-        <td></td>
-    </tr>                
+                  
     
 </table>
 
