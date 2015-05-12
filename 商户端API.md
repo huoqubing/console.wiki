@@ -109,13 +109,7 @@
         <td>地址</td>
         <td>是</td>
         <td></td>
-    </tr>           
-    <tr>
-        <td>fieldId</td>
-        <td>求职意向id</td>
-        <td>是</td>
-        <td>多个以逗号分隔</td>
-    </tr>  
+    </tr>            
     <tr>
         <td>businessLicencePic</td>
         <td>营业执照</td>
