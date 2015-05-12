@@ -275,6 +275,12 @@
         <td></td>
     </tr>
     <tr>
+        <td>merchantId</td>
+        <td>商家id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>jobType</td>
         <td>类型</td>
         <td>是</td>
