@@ -269,12 +269,6 @@
         <td></td>
     </tr>
     <tr>
-        <td>fieldId</td>
-        <td>种类</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
         <td>jobType</td>
         <td>类型</td>
         <td>是</td>
