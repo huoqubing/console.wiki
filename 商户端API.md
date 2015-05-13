@@ -263,7 +263,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>region</td>
+        <td>regionId</td>
         <td>区域</td>
         <td>是</td>
         <td></td>
