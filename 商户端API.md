@@ -157,7 +157,30 @@
 </table>
 
 ***
+###### 退出
 
+> `/merchant/logout`
+
+> `POST`
+
+> `{status:0,msg:成功}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
 ###### 已发布的招聘列表
 
 > `/merchant/postedJobList`
@@ -821,7 +844,7 @@
 
 ###### 退出
 
-> `/student/loginOut`
+> `/student/logout`
 
 > `POST`
 
