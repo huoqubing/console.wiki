@@ -1379,7 +1379,7 @@
 
 ###### 退出
 
-> `/student/loginOut`
+> `/student/logout`
 
 > `POST`
 
