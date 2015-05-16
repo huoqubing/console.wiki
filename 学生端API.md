@@ -944,12 +944,6 @@
         <td></td>
     </tr>
     <tr>
-        <td>name</td>
-        <td>姓名</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
         <td>age</td>
         <td>年龄</td>
         <td>是</td>
@@ -1049,12 +1043,6 @@
     <tr>
         <td>status</td>
         <td>状态</td>
-        <td>否</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>name</td>
-        <td>姓名</td>
         <td>否</td>
         <td></td>
     </tr>
