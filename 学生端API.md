@@ -927,12 +927,83 @@
         <td></td>
     </tr>
     <tr>
-        <td>content</td>
-        <td>简历内容</td>
+        <td>title</td>
+        <td>简历标题</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>isDefault</td>
+        <td>是否默认简历</td>
+        <td>否</td>
+        <td>不带该属性时，默认为否</td>
+    </tr>
+    <tr>
+        <td>status</td>
+        <td>状态</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>姓名</td>
         <td>是</td>
         <td></td>
     </tr>
-    
+    <tr>
+        <td>age</td>
+        <td>年龄</td>
+        <td>是</td>
+        <td>整型值</td>
+    </tr>
+        <tr>
+        <td>height</td>
+        <td>身高</td>
+        <td>是</td>
+        <td>整型值，单位为cm</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>school</td>
+        <td>学校</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>fieldId</td>
+        <td>感兴趣的领域Id</td>
+        <td>是</td>
+        <td>多个id以逗号分隔</td>
+    </tr>
+    <tr>
+        <td>introduce</td>
+        <td>个人介绍</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>experience</td>
+        <td>工作经历</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>email</td>
+        <td>邮箱</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>qq</td>
+        <td>qq</td>
+        <td>否</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
@@ -965,9 +1036,81 @@
         <td></td>
     </tr>    
     <tr>
-        <td>content</td>
-        <td>简历内容</td>
-        <td>是</td>
+        <td>title</td>
+        <td>简历标题</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>isDefault</td>
+        <td>是否默认简历</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>status</td>
+        <td>状态</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>姓名</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>age</td>
+        <td>年龄</td>
+        <td>否</td>
+        <td>整型值</td>
+    </tr>
+        <tr>
+        <td>height</td>
+        <td>身高</td>
+        <td>否</td>
+        <td>整型值，单位为cm</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域id</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>school</td>
+        <td>学校</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>fieldId</td>
+        <td>感兴趣的领域Id</td>
+        <td>否</td>
+        <td>多个id以逗号分隔</td>
+    </tr>
+    <tr>
+        <td>introduce</td>
+        <td>个人介绍</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>experience</td>
+        <td>工作经历</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>email</td>
+        <td>邮箱</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>qq</td>
+        <td>qq</td>
+        <td>否</td>
         <td></td>
     </tr>
     
