@@ -843,9 +843,10 @@
 
 > `POST`
 
+> `**返回值取JSON数组中第一个元素作为学生简历**`
+
 > `{status:0,data:[{id:1,nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主',school:'苏州大学',introduce:'我是一个好学生，希望雇用我',experience:'2014.06 在苏州大学兼职派单</br>',email:'xxx@gmail.com',qq:'333333333',age:24,height:178,isDefault:'N',regionId:100,status:"",title:"兼职简历"},{xxx},{xxx}]}`
 
-> `**返回值取JSON数组中第一个元素作为学生简历**`
 <table>
     <tr>
         <th>名称</th>
