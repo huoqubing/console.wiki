@@ -135,7 +135,7 @@
 
 > `POST`
 
-> {status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}
+> {status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5km","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}
 
 <table>
     <tr>
@@ -160,7 +160,7 @@
 
 > `POST`
 
-> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
+> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5km","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
 
 <table>
     <tr>
