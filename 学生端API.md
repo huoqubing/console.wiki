@@ -179,13 +179,13 @@
         <td>searchType</td>
         <td>查询类型</td>
         <td>否</td>
-        <td></td>
+        <td>见约定页</td>
     </tr>
     <tr>
         <td>searchValue</td>
         <td>查询关键字</td>
         <td>否</td>
-        <td></td>
+        <td>见约定页</td>
     </tr>
     <tr>
         <td>pageSize</td>
