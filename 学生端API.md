@@ -135,7 +135,7 @@
 
 > `POST`
 
-> {status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}
+> {status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}
 
 <table>
     <tr>
@@ -160,7 +160,7 @@
 
 > `POST`
 
-> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
+> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5公里","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -209,7 +209,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',readCount:20,needCount:2,salary:20.5,salaryUnit:'天',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'2015-03-30 20:23:23',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
+> `{status:0,data:{id:1,title:'照片英才',readCount:20,needCount:2,salary:20.5,salaryUnit:'元',address:'苏州市',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,beginTime:'1431608860666',chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger'}}`
 
 <table>
     <tr>
@@ -271,7 +271,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',status:'end'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'元',tag:'hot',beginTime:'1431608860666',status:'end'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -462,7 +462,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',dateTime:'2015-04-01',type:'-1'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',dateTime:'1431608860666',type:'-1'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -499,7 +499,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',longitude:20.232,latitude:130.003,dateTime:'2015-04-01',detail:'愚人节，找个人一块吃饭，看定影',type:'-1',comments:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',content:'这个活动不错',createTime:'2015-04-01 20:20:22'},{xxx},{xxx}]members:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'愚人节求饭局',location:'苏州大学',longitude:20.232,latitude:130.003,dateTime:'1431608860666',detail:'愚人节，找个人一块吃饭，看定影',type:'-1',comments:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',content:'这个活动不错',createTime:'1431608860666'},{xxx},{xxx}]members:[{id:1,phone:'13711111111',nickname:'大将军',gender:'男',avatar:'http://qiniu.com/img/adbXdkjf.png',score:200,slogan:'我的时间，我做主'},{xxx},{xxx}]},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1142,7 +1142,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',endTime:'2015-04-07 20:00:00',status:'done',merchantId:2,merchantName:'苏大兼职'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'元',tag:'hot',beginTime:'1431608860666',endTime:'1431608860666',status:'done',merchantId:2,merchantName:'苏大兼职'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1179,7 +1179,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'蛋黄派标题',createTime:'2015-03-30 10:20:32'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'蛋黄派标题',createTime:'1431608860666'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1332,7 +1332,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,merchantId:2,merchantName:'苏大兼职顾问',jobId:3,jobTitle:'照片派单',addCount:5,createTime:'2015-04-01 10:02:22'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,merchantId:2,merchantName:'苏大兼职顾问',jobId:3,jobTitle:'照片派单',addCount:5,createTime:'1431608860666'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1370,7 +1370,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,type:'activity',createTime:'2015-04-01 10:00:00',content:'这个活动好，很多美女'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,type:'activity',createTime:'1431608860666',content:'这个活动好，很多美女'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -1445,7 +1445,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'天',tag:'hot',beginTime:'2015-04-01 08:00:00',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'元',tag:'hot',beginTime:'1431608860666',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
 
 <table>
     <tr>
