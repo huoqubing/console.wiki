@@ -187,7 +187,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}]}`
+> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'1,2',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}]}`
 
 <table>
     <tr>
@@ -225,7 +225,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}}`
+> `{status:0,data:{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'1,2',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}}`
 
 <table>
     <tr>
@@ -371,9 +371,9 @@
     </tr>
     <tr>
         <td>chargeType</td>
-        <td>结算类型</td>
+        <td>结算方式</td>
         <td>否</td>
-        <td>表示现金结算、网上支付等等结算类型</td>
+        <td>1 表示按时结算 ，2表示按日结算，3 表示按周结算 ，4表示按月结算 ，5表示按件结算。多种结算方式并存时，以逗号分隔</td>
     </tr> 
     <tr>
         <td>beginTime</td>
