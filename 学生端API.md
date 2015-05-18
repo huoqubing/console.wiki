@@ -92,7 +92,13 @@
         <td>求职意向id</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
-    </tr>    
+    </tr>
+    <tr>
+        <td>studentCard</td>
+        <td>学生证url</td>
+        <td>否</td>
+        <td></td>
+    </tr>      
 </table>
 
 ***
