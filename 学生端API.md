@@ -1453,7 +1453,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'招聘促销',regionName:'苏州',fieldName:'促销',salary:20,salaryUnit:'元',tag:'hot',beginTime:'1431608860666',merchantId:2,merchantName:'苏大兼职顾问',status:'approve'},{xxx},{xxx}]}`
+> `{"status":"0","data":[{"address":"","appreciateCount":0,"beginTime":1431608860666,"chargeType":"","contactInfo":"","contacts":"","createTime":1431535086833,"description":"","distance":"20.5km","endTime":1431608860666,"favoriteCount":1,"fieldId":"chwl","id":8,"isAuction":"N","jobType":"兼职","latitude":70.7,"longitude":60.6,"merchantId":5,"merchantName":"","needCount":10,"readCount":0,"referPrice":1000.0,"regionId":100,"require":"","salary":50.5,"salaryUnit":"RMB","status":"approve","tag":"","title":"发传单","updateTime":1431535086833,"workTime":""},{xxxx},{xxxx}]}`
 
 <table>
     <tr>
