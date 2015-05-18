@@ -135,7 +135,7 @@
 
 > `POST`
 
-> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"cash","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5km","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
+> `{status:0,data:[{"address":"","appreciateCount":0,"beginTime":1431611268020,"chargeType":"1,2","contactInfo":"","contacts":"","createTime":1431611268020,"description":"","distance":"20.5km","endTime":1431611268020,"favoriteCount":0,"fieldId":"2,4,5","id":16,"isAuction":"","jobType":"","latitude":0.0,"longitude":0.0,"merchantId":5,"merchantName":"maybeexist","needCount":100,"readCount":0,"referPrice":0.0,"regionId":100,"require":"活兒好，手巧","salary":0.0,"salaryUnit":"元","status":"","tag":"","title":"家教","updateTime":1431611268020,"workTime":""},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -160,7 +160,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'1,2',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -209,7 +209,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}}`
+> `{status:0,data:{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'1,2',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'}}`
 
 <table>
     <tr>
@@ -1144,7 +1144,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'cash',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'照片英才',workTime:'上午 下午',readCount:20,favoriteCount:3,appreciateCount:3,fieldId:'1,2,3',needCount:2,salary:20.5,salaryUnit:'元',address:'南京市秦淮区街道',contacts:'陈小姐',contactInfo:'13711111111',longitude:20.123,latitude:123.032,chargeType:'1,2',isAuction:'N',referPrice:20.0,tag:'danger',beginTime:'1431694082048',endTime:'1431694082048',description:'负责向南京市沿街门面免费投放刊物',require:'身体健康',merchantId:'5',merchantName:'maybeexist',distance:'20.5km'},{xxx},{xxx}]}`
 
 <table>
     <tr>
