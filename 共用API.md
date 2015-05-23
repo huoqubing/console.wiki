@@ -353,10 +353,10 @@
         <td></td>
     </tr>
     <tr>
-        <td>type</td>
+        <td>userType</td>
         <td>客户类型</td>
         <td>是</td>
-        <td>merchant(企业)/student(学生)</td>
+        <td>1 代表学生， 2 代表商户</td>
     </tr>
     <tr>
         <td>clientType</td>
