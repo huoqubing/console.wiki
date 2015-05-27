@@ -156,6 +156,18 @@
         <td>是</td>
         <td></td>
     </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认页大小为10</td>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认页号为1</td>
+    </tr>
 </table>
 
 ***
