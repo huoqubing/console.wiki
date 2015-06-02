@@ -300,7 +300,7 @@
 
 > `POST`
 
-> `{status:0,data:{isNeed:'Y',type:'android',url:'xxxx.apk',version:'1.2'}}`
+> `{status:0,data:{isNeed:'Y',type:'android',fileKey:'xxxx.apk',version:'1.2'}}`
 
 <table>
     <tr>
