@@ -98,7 +98,13 @@
         <td>学生证url</td>
         <td>否</td>
         <td></td>
-    </tr>      
+    </tr> 
+    <tr>
+        <td>gender</td>
+        <td>性别</td>
+        <td>否</td>
+        <td></td>
+    </tr>     
 </table>
 
 ***
