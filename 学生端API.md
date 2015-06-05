@@ -1144,7 +1144,24 @@
         <td>否</td>
         <td></td>
     </tr>
-    
+    <tr>
+        <td>nickname</td>
+        <td>昵称</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>gender</td>
+        <td>性别</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>avatar</td>
+        <td>头像</td>
+        <td>否</td>
+        <td></td>
+    </tr>
 </table>
 
 ***
