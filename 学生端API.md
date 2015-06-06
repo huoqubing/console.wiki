@@ -200,16 +200,18 @@
         <td></td>
     </tr>
     <tr>
-        <td>searchType</td>
-        <td>查询类型</td>
-        <td>否</td>
-        <td>见约定页</td>
-    </tr>
-    <tr>
         <td>searchValue</td>
         <td>查询关键字</td>
         <td>否</td>
-        <td>见约定页</td>
+        <td>
+            具体值为一json字符串。各字段如下：
+            jobType:兼职类型，兼职/实习/寒暑工/活动
+            regionId:地区id
+            title:首页搜索，按名称
+            fieldId:类型id
+            chargeType:结算类型
+            filter:distance(离我最近)/time(最新发布)/isAuction(是否竞选)
+        </td>
     </tr>
     <tr>
         <td>pageSize</td>
