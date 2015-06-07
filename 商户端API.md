@@ -804,7 +804,7 @@
     <tr>
         <td>content</td>
         <td>内容</td>
-        <td>否</td>
+        <td>是</td>
         <td></td>
     </tr>      
 </table>
