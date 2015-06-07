@@ -1395,7 +1395,9 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,merchantId:2,merchantName:'苏大兼职顾问',jobId:3,jobTitle:'照片派单',addCount:5,createTime:'1431608860666'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,commentType:'MTS',merchantId:2,merchantName:'苏大兼职顾问',jobId:3,jobTitle:'照片派单',addCount:5,createTime:'1431608860666'},{xxx},{xxx}]}`
+
+>commentType 评论类型：MTS(商户评论学生)/STM(学生评论商户)/STJ(学生评论兼职)
 
 <table>
     <tr>
@@ -1435,6 +1437,7 @@
 
 > `{status:0,data:[{id:1,type:'activity',createTime:'1431608860666',content:'这个活动好，很多美女'},{xxx},{xxx}]}`
 
+>commentType 评论类型：MTS(商户评论学生)/STM(学生评论商户)/STJ(学生评论兼职)
 <table>
     <tr>
         <th>名称</th>
@@ -1458,6 +1461,56 @@
         <td>page</td>
         <td>分页</td>
         <td>否</td>
+        <td></td>
+    </tr>        
+           
+</table>
+
+***
+
+###### 保存评论
+
+> `/student/saveComment`
+
+> `POST`
+
+> `{status:0,data:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>commentType</td>
+        <td>评论类型</td>
+        <td>是</td>
+        <td>STM(学生评论商户)/STJ(学生评论兼职)</td>
+    </tr>
+    <tr>
+        <td>toId</td>
+        <td>被评论项ID</td>
+        <td>是</td>
+        <td>商户ID或者兼职ID</td>
+    </tr> 
+    <tr>
+        <td>score</td>
+        <td>评分</td>
+        <td>是</td>
+        <td></td>
+    </tr>  
+    <tr>
+        <td>content</td>
+        <td>评论内容</td>
+        <td>是</td>
         <td></td>
     </tr>        
            
